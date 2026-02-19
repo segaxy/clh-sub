@@ -1,0 +1,5 @@
+{
+  "name": "clh-sub",
+  "compatibility_date": "2025-06-01",
+  "main": "worker.js"
+}
